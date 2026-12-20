@@ -38,9 +38,9 @@ A full-stack AI-powered English learning web app built for Brazilian IT professi
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/fluent-ai.git
-cd fluent-ai
-npm install
+git clone https://github.com/LucaSilvaDev/FluentAI.git
+cd FluentAI
+npm ci
 ```
 
 ### Configuration
