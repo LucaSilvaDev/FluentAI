@@ -5,20 +5,33 @@ Download and install from: https://nodejs.org (choose the LTS version)
 
 After installing, restart your terminal/PowerShell.
 
-## 2. Install dependencies
-Open PowerShell in this folder and run:
-```
-npm install
+## 2. Clone the repository and install dependencies
+
+If you already cloned the repository, open its folder and run `npm ci`.
+Otherwise, run:
+
+```bash
+git clone https://github.com/LucaSilvaDev/FluentAI.git
+cd FluentAI
+npm ci
 ```
 
-## 3. Add your API Key (optional but recommended)
-Copy `.env.example` to `.env` and add your Anthropic API key:
-```
-ANTHROPIC_API_KEY=sk-ant-...
-```
-Get a free key at: https://console.anthropic.com
+## 3. Configure Gemini for AI features
 
-You can also add the key directly inside the app at Settings → API Key.
+Create a Gemini API key in [Google AI Studio](https://aistudio.google.com/app/apikey).
+From the project folder, copy the environment template:
+
+**Windows PowerShell:** `Copy-Item .env.example .env`
+
+**macOS or Linux:** `cp .env.example .env`
+
+Open `.env` and replace the placeholder with your own key:
+
+```dotenv
+GEMINI_API_KEY=your_gemini_api_key_here
+```
+
+Keep the key in your local `.env` file. Never commit or share it.
 
 ## 4. Start the server
 ```
